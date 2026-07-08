@@ -1,0 +1,9 @@
+{
+  "name": "cmic-netlify",
+  "version": "1.0.0",
+  "description": "CMIC OS System - Netlify deployment",
+  "private": true,
+  "devDependencies": {
+    "@netlify/blobs": "^6.0.0"
+  }
+}

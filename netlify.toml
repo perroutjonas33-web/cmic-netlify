@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+  command = "echo 'Deploy ready'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

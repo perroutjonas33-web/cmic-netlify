@@ -1,0 +1,49 @@
+🚀 CMIC OS SYSTEM - NETLIFY DEPLOYMENT
+=====================================
+
+✅ SEU PROJETO ESTÁ PRONTO PARA DEPLOY!
+
+📁 ARQUIVOS CRIADOS:
+- index.html (seu site, 100% igual ao original)
+- storage-sync.js (sincroniza dados com servidor)
+- netlify/functions/storage.js (API backend)
+- netlify.toml (configuração do Netlify)
+- package.json (dependências)
+
+⚡ COMO FAZER O DEPLOY (3 PASSOS):
+
+1️⃣ ENVIAR PARA GITHUB
+   - Criar novo repositório em https://github.com/new
+   - Nome: "cmic-netlify" (ou outro que quiser)
+   - Copiar comandos do GitHub e rodar no terminal:
+
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git branch -M main
+   git remote add origin https://github.com/SEU-USUARIO/cmic-netlify.git
+   git push -u origin main
+
+2️⃣ CONECTAR NO NETLIFY
+   - Ir para https://netlify.com
+   - Clicar "New site from Git"
+   - Escolher GitHub e o repositório "cmic-netlify"
+   - Settings padrão está OK:
+     * Build command: deixar vazio
+     * Publish directory: .
+   - Clicar "Deploy site"
+
+3️⃣ PRONTO!
+   - Seu site aparecerá em https://seu-site.netlify.app
+   - Pode compartilhar esse link
+
+💾 DADOS:
+- Funcionam EXATAMENTE como antes (localStorage)
+- Ficam salvos localmente E na nuvem (Netlify Blobs)
+- Sincroniza automaticamente em background
+
+🔄 FUNCIONA OFFLINE?
+Sim! Continua funcionando sem internet, sincroniza quando conectar.
+
+❓ DÚVIDAS?
+Veja o arquivo DEPLOY.md para mais detalhes.
